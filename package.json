@@ -1,0 +1,30 @@
+{
+  "name": "20261210",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hickfgh/20261210.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Hickfgh/20261210/issues"
+  },
+  "homepage": "https://github.com/Hickfgh/20261210#readme",
+  "devDependencies": {
+    "sass": "^1.109.0",
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "bootstrap": "^6.0.0-alpha.2"
+  }
+}
